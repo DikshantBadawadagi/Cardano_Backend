@@ -1,0 +1,9 @@
+#add .env
+.env
+#add node modules
+node_modules/
+#add venv
+venv/
+#add python cache
+__pycache__/
+*.pyc
