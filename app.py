@@ -138,4 +138,4 @@ if __name__ == '__main__':
         traceback.print_exc()
 
     # For local development, you might want to run the Flask server on a different port
-    app.run(debug=True, port=5000)
+    app.run(host="0.0.0.0", debug=True, port=5000)
